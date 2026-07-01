@@ -1,6 +1,8 @@
 # 🤖 Bot Traductor de Subtítulos Multi-IA
 
-¡Bienvenido al **Bot Traductor de Subtítulos Multi-IA**! Este es un bot de Telegram diseñado para traducir tus archivos de subtítulos de forma inteligente utilizando los modelos de Inteligencia Artificial más avanzados (como Gemini, GPT, Claude y DeepSeek), preservando intactos todos los estilos, tiempos (timings), efectos de karaoke y etiquetas de formato original.
+¡Bienvenido al **Bot Traductor de Subtítulos Multi-IA**! Este es un bot de Telegram diseñado para traducir tus archivos de subtítulos de forma inteligente utilizando modelos de Inteligencia Artificial de última generación, preservando intactos todos los estilos, tiempos (timings), efectos de karaoke y etiquetas de formato original.
+
+> 📢 **Nota sobre la IA:** Actualmente, el bot utiliza **Google Gemini** como el motor de traducción activo. Muy pronto se agregarán opciones adicionales con otros proveedores líderes como OpenAI (GPT), Anthropic (Claude) y DeepSeek para que puedas elegir tu preferido.
 
 Puedes interactuar con el bot directamente en Telegram: [@traductorqjbot](https://t.me/traductorqjbot)
 
